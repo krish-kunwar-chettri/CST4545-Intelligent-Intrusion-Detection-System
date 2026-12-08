@@ -1,0 +1,27 @@
+# Dataset files
+datasets/*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Trained models
+models/*.pth
+models/*.pkl
+models/*.joblib
+
+# Generated results
+results/
+
+# Environment variables
+.env
+
+# VS Code local settings
+.vscode/
