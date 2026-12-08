@@ -18,7 +18,8 @@ models/*.pkl
 models/*.joblib
 
 # Generated results
-results/
+results/*.csv
+results/*.xlsx
 
 # Environment variables
 .env
