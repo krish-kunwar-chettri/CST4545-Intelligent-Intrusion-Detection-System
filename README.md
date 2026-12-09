@@ -77,11 +77,11 @@ Implementation of a feedforward Neural Network using PyTorch. The network uses f
 
 The models were evaluated using accuracy, precision, recall, and F1-score.
 
-| Model | Accuracy | Precision | Recall | F1-score |
-|---|---:|---:|---:|---:|
-| Decision Tree | 81.51% | 95.99% | 70.47% | 81.27% |
-| Random Forest | 77.84% | 96.90% | 63.09% | 76.42% |
-| Neural Network | 78.78% | 92.78% | 68.02% | 78.49% |
+| Model           | Accuracy | Precision | Recall | F1-score |
+|:----------------|---------:|----------:|-------:|---------:|
+| Decision Tree   | 81.51%   | 95.99%    | 70.47% | 81.27%   |
+| Random Forest   | 77.84%   | 96.90%    | 63.09% | 76.42%   |
+| Neural Network  | 78.78%   | 92.78%    | 68.02% | 78.49%   |
 
 The Decision Tree achieved the highest accuracy, recall, and F1-score among the three evaluated models. The Random Forest achieved the highest precision.
 
@@ -121,12 +121,14 @@ python -m venv .venv
 
 Activate it:
 
-**Windows PowerShell**
+#### Windows PowerShell**
+
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-**macOS / Linux**
+#### macOS / Linux**
+
 ```bash
 source .venv/bin/activate
 ```
@@ -145,7 +147,7 @@ Place the module-provided `Train.csv` and `Test.csv` files inside the `datasets/
 
 Make sure the trained model files are present inside `models/` and the test dataset is available inside `datasets/`.
 
-**Step 1 – Start the server**
+### Step 1 – Start the server
 
 Open a terminal and run:
 
@@ -153,7 +155,7 @@ Open a terminal and run:
 python server.py
 ```
 
-**Step 2 – Run the client**
+### Step 2 – Run the client
 
 Open a second terminal, activate the same virtual environment, and run:
 
@@ -185,8 +187,8 @@ The `results/` directory contains visualisations generated during the project, i
 
 ## Author
 
-**Krishna Kunwar**
+Krishna Kunwar
 
 ## Academic Module
 
-**CST4545 – Programming, Systems and Networks for Modern Computing**
+CST4545 – Programming, Systems and Networks for Modern Computing
