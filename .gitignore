@@ -8,6 +8,7 @@ __pycache__/
 # Virtual environments
 venv/
 .venv/
+.venv312/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
