@@ -30,3 +30,6 @@ results/*.xlsx
 
 # Ignore the project Python 3.12 environment
 /.venv312/
+
+!models/decision_tree_model.pkl
+!models/preprocessor.pkl
