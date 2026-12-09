@@ -27,3 +27,6 @@ results/*.xlsx
 
 # VS Code local settings
 .vscode/
+
+# Ignore the project Python 3.12 environment
+/.venv312/
